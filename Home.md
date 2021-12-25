@@ -1,0 +1,1 @@
+This is the documentation for the **Texture Bake** add-on for Blender.
