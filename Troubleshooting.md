@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Baking creates unexpected results
 
 This may be caused by a lot of things. Here are some common causes for unexpected bake results:
